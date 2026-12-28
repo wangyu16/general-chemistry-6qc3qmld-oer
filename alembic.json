@@ -11,14 +11,6 @@
     "department": "Department of Chemistry, University of Louisiana at Lafayette"
   },
   "license": "CC-BY-4.0",
-  "publicRepo": {
-    "owner": "wangyu16",
-    "name": "general-chemistry-6qc3qmld-oer"
-  },
-  "privateRepo": {
-    "owner": "wangyu16",
-    "name": "general-chemistry-6qc3qmld-private"
-  },
   "chapters": [
     {
       "slug": "01-getting-started",
